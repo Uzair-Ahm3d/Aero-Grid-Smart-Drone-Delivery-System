@@ -4,7 +4,7 @@
 
 Aero-Grid is a full-stack visualization of four classical AI techniques cooperating to plan and execute a multi-stop delivery mission across a 40x40 city grid. A FastAPI backend exposes each algorithm as a stateless endpoint; a Next.js frontend renders every decision step in real time on an interactive canvas and a 3D scene.
 
-Built as a semester project for **CSC-411 Artificial Intelligence**, BSIT 6B, Spring 2026.
+
 
 ---
 
@@ -120,13 +120,3 @@ Open `http://localhost:3000`. The frontend talks to the backend at `http://127.0
 - CORS is restricted to `localhost:3000` and `127.0.0.1:3000` during development.
 
 ---
-
-## Course Context
-
-CSC-411 Artificial Intelligence, BSIT 6B, Spring 2026. This repository is an academic deliverable; it is not intended for production deployment.
-
----
-
-## License
-
-Released for academic and educational use.
